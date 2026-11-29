@@ -55,6 +55,7 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 | 6 | Which sales channel grew its share from FY24 to FY25, and can the head of finance see it in one look? | Comparing two points in time? Draw slopes, not two pies. | [Day-6](Day-6) | [Day-6](https://lnkd.in/p/gCyn4f2U) |
 | 7 | How did on-time delivery change from FY24 to FY25, and can Thor see it without reading a chart? | One or two numbers? Skip the chart and say the number. | [Day-7](./Day-7) | [Day-7](https://lnkd.in/p/gsE8xNuY) |
 | 8 | Is demand rising and when does it peak, so Thor's team can plan warehouse staff for next year? | Long daily series? Draw a line and smooth the noise. | [Day-8](./Day-8) | [Day-8](https://lnkd.in/p/gn3qBXia) |
+| 9 | Which months of this year's revenue are real and which are forecast, and can the board tell them apart before quoting March? | Actuals are solid. Forecasts are dotted. | [Day-9](Day-9) | [Day-9]() |
 
 ---
 
