@@ -47,15 +47,15 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 
 | Day | Question | Rule | Folder | LinkedIn Post |
 | --- | --- | --- | --- | --- |
-| 1 | What would you change in a revenue bar chart before it reaches the board? | A bar's length is its value, so the axis starts at zero. | [Day-1](Day-1) | [Day 1](https://lnkd.in/p/gUGATZwJ) |
-| 2 | Which product category is AtliQ's #2 earner, and can the manager see it in under five seconds? | If people must compare the parts, use sorted bars, not a pie. | [Day-2](Day-2) | [Day-2](https://lnkd.in/p/g8kD7P2J) |
-| 3 | Which three cities will the manager visit, and can the travel team see them at a glance? | Sort bars by value, not by the alphabet. | [Day-3](Day-3) | [Day-3](https://lnkd.in/p/gUK6z4wP) |
-| 4 | Which product sold the most units in FY25, and can the manager read every product name without tilting their head? | If readers must tilt their heads, flip to horizontal bars. | [Day-4](Day-4) | [Day-4](https://lnkd.in/p/gnd_UrkG) |
-| 5 | Which region led sales, and can the COO compare all five regions without seeing a fake trend? | Lines are for time, categories get bars. | [Day-5](Day-5) | [Day-5](https://lnkd.in/p/gEkvM3kD) |
-| 6 | Which sales channel grew its share from FY24 to FY25, and can the head of finance see it in one look? | Comparing two points in time? Draw slopes, not two pies. | [Day-6](Day-6) | [Day-6](https://lnkd.in/p/gCyn4f2U) |
-| 7 | How did on-time delivery change from FY24 to FY25, and can Thor see it without reading a chart? | One or two numbers? Skip the chart and say the number. | [Day-7](./Day-7) | [Day-7](https://lnkd.in/p/gsE8xNuY) |
-| 8 | Is demand rising and when does it peak, so Thor's team can plan warehouse staff for next year? | Long daily series? Draw a line and smooth the noise. | [Day-8](./Day-8) | [Day-8](https://lnkd.in/p/gn3qBXia) |
-| 9 | Which months of this year's revenue are real and which are forecast, and can the board tell them apart before quoting March? | Actuals are solid. Forecasts are dotted. | [Day-9](Day-9) | [Day-9](https://lnkd.in/p/gDFppvAh) |
+| 1 | What would you change in a revenue bar chart before it reaches the board? | A bar's length is its value, so the axis starts at zero. | [Day-01](Day-01) | [Day 1](https://lnkd.in/p/gUGATZwJ) |
+| 2 | Which product category is AtliQ's #2 earner, and can the manager see it in under five seconds? | If people must compare the parts, use sorted bars, not a pie. | [Day-02](Day-02) | [Day-2](https://lnkd.in/p/g8kD7P2J) |
+| 3 | Which three cities will the manager visit, and can the travel team see them at a glance? | Sort bars by value, not by the alphabet. | [Day-03](Day-03) | [Day-3](https://lnkd.in/p/gUK6z4wP) |
+| 4 | Which product sold the most units in FY25, and can the manager read every product name without tilting their head? | If readers must tilt their heads, flip to horizontal bars. | [Day-04](Day-04) | [Day-4](https://lnkd.in/p/gnd_UrkG) |
+| 5 | Which region led sales, and can the COO compare all five regions without seeing a fake trend? | Lines are for time, categories get bars. | [Day-05](Day-05) | [Day-5](https://lnkd.in/p/gEkvM3kD) |
+| 6 | Which sales channel grew its share from FY24 to FY25, and can the head of finance see it in one look? | Comparing two points in time? Draw slopes, not two pies. | [Day-06](Day-06) | [Day-6](https://lnkd.in/p/gCyn4f2U) |
+| 7 | How did on-time delivery change from FY24 to FY25, and can Thor see it without reading a chart? | One or two numbers? Skip the chart and say the number. | [Day-07](./Day-07) | [Day-7](https://lnkd.in/p/gsE8xNuY) |
+| 8 | Is demand rising and when does it peak, so Thor's team can plan warehouse staff for next year? | Long daily series? Draw a line and smooth the noise. | [Day-08](./Day-08) | [Day-8](https://lnkd.in/p/gn3qBXia) |
+| 9 | Which months of this year's revenue are real and which are forecast, and can the board tell them apart before quoting March? | Actuals are solid. Forecasts are dotted. | [Day-09](Day-09) | [Day-9](https://lnkd.in/p/gDFppvAh) |
 
 ---
 
