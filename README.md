@@ -56,7 +56,7 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 | 7 | How did on-time delivery change from FY24 to FY25, and can Thor see it without reading a chart? | One or two numbers? Skip the chart and say the number. | [Day-07](./Day-07) | [Day-7](https://lnkd.in/p/gsE8xNuY) |
 | 8 | Is demand rising and when does it peak, so Thor's team can plan warehouse staff for next year? | Long daily series? Draw a line and smooth the noise. | [Day-08](./Day-08) | [Day-8](https://lnkd.in/p/gn3qBXia) |
 | 9 | Which months of this year's revenue are real and which are forecast, and can the board tell them apart before quoting March? | Actuals are solid. Forecasts are dotted. | [Day-09](Day-09) | [Day-9](https://lnkd.in/p/gDFppvAh) |
-| 10 | Did revenue really fall in FY25, and can the COO compare every bar when years, quarters and months share one axis? | One axis, one time unit. | [Day-10](Day-10) | |
+| 10 | Did revenue really fall in FY25, and can the COO compare every bar when years, quarters and months share one axis? | One axis, one time unit. | [Day-10](Day-10) | [Day-10](https://lnkd.in/p/g-4bh5Q3) |
 
 ---
 
