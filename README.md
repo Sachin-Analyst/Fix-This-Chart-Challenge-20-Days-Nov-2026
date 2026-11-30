@@ -57,6 +57,7 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 | 8 | Is demand rising and when does it peak, so Thor's team can plan warehouse staff for next year? | Long daily series? Draw a line and smooth the noise. | [Day-08](./Day-08) | [Day-8](https://lnkd.in/p/gn3qBXia) |
 | 9 | Which months of this year's revenue are real and which are forecast, and can the board tell them apart before quoting March? | Actuals are solid. Forecasts are dotted. | [Day-09](Day-09) | [Day-9](https://lnkd.in/p/gDFppvAh) |
 | 10 | Did revenue really fall in FY25, and can the COO compare every bar when years, quarters and months share one axis? | One axis, one time unit. | [Day-10](Day-10) | [Day-10](https://lnkd.in/p/g-4bh5Q3) |
+| 11 | Which product category is taking off, and can the marketing team spot it without following twelve crossing lines? | Too many lines? Grey them all and colour the one that matters. | [Day-11](./Day-11) | [Day-11]|
 
 ---
 
