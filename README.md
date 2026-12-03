@@ -59,6 +59,7 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 | 10 | Did revenue really fall in FY25, and can the COO compare every bar when years, quarters and months share one axis? | One axis, one time unit. | [Day-10](Day-10) | [Day-10](https://lnkd.in/p/g-4bh5Q3) |
 | 11 | Which product category is taking off, and can the marketing team spot it without following twelve crossing lines? | Too many lines? Grey them all and colour the one that matters. | [Day-11](./Day-11) | [Day-11](https://lnkd.in/p/gHyZMQVH)|
 | 12 | Which market needs the discussion, and can the country heads spot it without matching eight colours to a legend? | Grey by default. Colour by exception. | [Day-12](Day-12) | [Day-12](https://lnkd.in/p/gqtwEZcE) |
+| 13 | Which regions grew and which shrank, and can every region head tell them apart when red and green look alike? | Never let red vs green carry the message alone. | [Day-13](Day-13) | [Day-13] |
 
 ---
 
