@@ -60,7 +60,7 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 | 11 | Which product category is taking off, and can the marketing team spot it without following twelve crossing lines? | Too many lines? Grey them all and colour the one that matters. | [Day-11](./Day-11) | [Day-11](https://lnkd.in/p/gHyZMQVH)|
 | 12 | Which market needs the discussion, and can the country heads spot it without matching eight colours to a legend? | Grey by default. Colour by exception. | [Day-12](Day-12) | [Day-12](https://lnkd.in/p/gqtwEZcE) |
 | 13 | Which regions grew and which shrank, and can every region head tell them apart when red and green look alike? | Never let red vs green carry the message alone. | [Day-13](Day-13) | [Day-13](https://lnkd.in/p/gDcHVWhs) |
-| 14 | Which month deserves the attention, and can the manager spot it without chasing seven colours and five arrows? | If everything is highlighted, nothing is. | [Day-14](Day-14) | [Day-14]|
+| 14 | Which month deserves the attention, and can the manager spot it without chasing seven colours and five arrows? | If everything is highlighted, nothing is. | [Day-14](Day-14) | [Day-14](https://lnkd.in/p/ga8rUmKJ)|
 
 ---
 
