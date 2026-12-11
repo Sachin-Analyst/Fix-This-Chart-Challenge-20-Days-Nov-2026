@@ -63,6 +63,7 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 | 14 | Which month deserves the attention, and can the manager spot it without chasing seven colours and five arrows? | If everything is highlighted, nothing is. | [Day-14](Day-14) | [Day-14](https://lnkd.in/p/ga8rUmKJ)|
 | 15 | Which channel is actually changing, and can the sales team spot it without reading 36 labels and a legend? | Label the data. Delete the decoration. | [Day-15](Day-15) | [Day-15](https://lnkd.in/p/gkw2SB5k) |
 | 16 | What happened to units and when, and can leadership see it from the title alone? | Your title should say what happened, not what the chart is. | [Day-16](Day-16) | [Day 16] |
+| 17 | Did revenue grow as fast as marketing spend, and can the budget meeting see the truth without a second axis? | Two measures, two charts. Not two axes. | [Day-17](Day-17) | [Day-17] |
 
 ---
 
