@@ -78,8 +78,8 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 
 <table>
   <tr>
-    <td align="center"><img src="Codebasics_Fix_The_Chart_Poster.png" height="540" alt="Codebasics Fix the Chart poster"></td>
-    <td align="center"><img src="Codebasics_Fix_This_Chart_Leaderboard.png" height="540" alt="Fix This Chart leaderboard"></td>
+    <td align="center"><img src="Assets/Codebasics_Fix_The_Chart_Poster.png" height="540" alt="Codebasics Fix the Chart poster"></td>
+    <td align="center"><img src="Assets/Codebasics_Fix_This_Chart_Leaderboard.png" height="540" alt="Fix This Chart leaderboard"></td>
   </tr>
   <tr>
     <td align="center">Featured in the Codebasics bootcamp poster</td>
