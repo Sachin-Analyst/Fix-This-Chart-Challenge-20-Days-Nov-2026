@@ -9,6 +9,7 @@ Welcome to my Codebasics "Fix This Chart" Challenge project. This repository doc
 - [Introduction](#introduction)
 - [Project Description](#project-description)
 - [Day-by-Day Index](#day-by-day-index)
+- [Recognition](#recognition)
 - [Key Features](#key-features)
 - [Usage](#usage)
 - [Credits](#credits)
