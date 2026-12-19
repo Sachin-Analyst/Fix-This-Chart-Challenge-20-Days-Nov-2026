@@ -131,3 +131,8 @@ Open the `.pbix` file in Power BI Desktop. The data was imported from the Excel 
 ## License
 
 This project is licensed under the MIT License. See the [LICENSE](LICENSE) file for details.
+
+## Last-updated
+
+19 December 2026
+
