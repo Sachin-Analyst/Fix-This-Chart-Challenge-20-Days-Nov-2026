@@ -77,7 +77,7 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 - Featured among the participants of the Codebasics "Fix the Chart Visual Challenge" DA Bootcamp
 - Completed 20 of 20 days (100% attendance) with a 20-day streak, as shown on the bootcamp leaderboard
 
-| ![Featured in the Codebasics Fix the Chart poster](assets/Codebasics_Fix_The_Chart_Poster.png) | ![Final leaderboard](assets/Codebasics_Fix_This_Chart_Leaderboard.png) |
+| ![Codebasics_Fix_The_Chart_Poster](assets/Codebasics_Fix_The_Chart_Poster.png) | ![Codebasics_Fix_This_Chart_Leaderboard](assets/Codebasics_Fix_This_Chart_Leaderboard.png) |
 | :---: | :---: |
 | Featured in the Codebasics bootcamp poster | Final leaderboard: 20 of 20 days, 20-day streak |
 
