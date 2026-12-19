@@ -64,8 +64,8 @@ The rules below grow into a 20-point checklist to run on any dashboard before so
 | 15 | Which channel is actually changing, and can the sales team spot it without reading 36 labels and a legend? | Label the data. Delete the decoration. | [Day-15](Day-15) | [Day-15](https://lnkd.in/p/gkw2SB5k) |
 | 16 | What happened to units and when, and can leadership see it from the title alone? | Your title should say what happened, not what the chart is. | [Day-16](Day-16) | [Day 16](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_day-16-activity-7538934283495755776-jb9-?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY) |
 | 17 | Did revenue grow as fast as marketing spend, and can the budget meeting see the truth without a second axis? | Two measures, two charts. Not two axes. | [Day-17](Day-17) | [Day-17](https://lnkd.in/p/dWP6r56p) |
-| 18 | Is 4.2 net sales good, and can the manager tell without asking anyone? | A number without a comparison is just a number. | [Day-18](Day-18) | [Day-18] |
-| 19 | Where should the KPIs sit on a Monday morning dashboard, and can the head of finance see them first without hunting for them? | Put the most important number where the eye lands first: top-left. | [Day-19](Day-19) | [Day-19] |
+| 18 | Is 4.2 net sales good, and can the manager tell without asking anyone? | A number without a comparison is just a number. | [Day-18](Day-18) | [Day-18](https://lnkd.in/p/dWP6r56p) |
+| 19 | Where should the KPIs sit on a Monday morning dashboard, and can the head of finance see them first without hunting for them? | Put the most important number where the eye lands first: top-left. | [Day-19](Day-19) | [Day-19](https://www.linkedin.com/posts/vishnu-ram-sachin-d-_day-19-activity-7539638100516347907-qXc9?utm_source=share&utm_medium=member_desktop&rcm=ACoAAD-YjK4B1ekkuKaP0cSvVwYi6kAAiCTAQhY) |
 | 20 | Which six rules from this series are broken on the FY25 dashboard, and can the COO see where to look first? | Run every chart through the 5-question scorecard before you share it. | [Day-20](Day-20) | [Day-20] |
 
 ---
